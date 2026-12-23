@@ -1,23 +1,32 @@
 # Suriya Chellappan
 
-### Software Engineer | Agentic AI & Automation
+### AI Software Engineer | Agentic AI · LLMs · Backend Systems
 
-I build reliable AI and automation systems that turn complex data into useful decisions and real-world action.
+I build production AI systems, backend services, and robotics software. My work spans LLM integration, model fine-tuning, retrieval-augmented generation, cloud deployment, and robot manipulation research.
 
-[Portfolio](https://suriya911.vercel.app) · [LinkedIn](https://www.linkedin.com/in/suriya-chellappan/) · [Email](mailto:suriyachellappan17@gmail.com)
+[Portfolio](https://suriya911.vercel.app) · [LinkedIn](https://www.linkedin.com/in/suriya-chellappan/) · [GitHub](https://github.com/suriya911) · [Email](mailto:suriyachellappan.tech@gmail.com)
 
-## What I build
+## Experience
 
-My work spans generative and agentic AI, backend and cloud engineering, real-time data pipelines, and robotics. I enjoy taking ideas from clear problem statements through deployment and iteration, with a focus on reliability, measurable outcomes, and responsible operation.
+- **AI Software Engineer · JPMorgan Chase & Co.** — Integrated GPT-4o function calling into compliance document review, reducing average analyst review time from 40 to 28 minutes on initial submission batches. Contributed to a LangChain and Pinecone pipeline for regulatory precedents. Prompt caching reduced mean latency on two FastAPI endpoints from 2.1 seconds to under 900 milliseconds.
+- **AI Research Assistant · Software Engineer · San Jose State University Research Foundation** — Fine-tuned Llama-3.1-8B with QLoRA on 80,000 biomedical documents, improving evaluation perplexity from 13.4 to 9.8 and reducing training cost per run from $160 to $55. Built FAISS search over 80,000 abstracts with top-five results in under 200 milliseconds. Research also covered robot manipulation demonstrations and robotic-arm calibration.
+- **Software Engineer · Persistent Systems** — Built Spring Boot APIs for a retail order platform serving thousands of daily users, with p99 response time under 300 milliseconds. Improved PostgreSQL query time from 2.1 seconds to 0.4 seconds and supported AWS ECS deployments, CI/CD, and a zero-data-loss MySQL-to-PostgreSQL migration.
 
-## Selected work
+## Selected projects
 
-- **[FoodFlow AI](https://github.com/suriya911/FoodFlow-AI)** — six-agent dispatch workflow with model routing and automatic fallback.
-- **[Token-Shrinker](https://github.com/suriya911/Token-Shrinker)** — reduced estimated context tokens by 57.6% on a checked-in demo benchmark while retaining all required evidence and correct citations.
-- **[ClaimPilot Pro](https://github.com/suriya911/ClaimPilot-Pro)** — AI-assisted medical coding with clinical-note extraction and claim-risk review.
+- **[FoodFlow AI](https://github.com/suriya911/FoodFlow-AI)** — Four-agent LangGraph workflow for food and ride requests, with two-tier model routing and automatic fallback. End-to-end decisions complete in under 15 seconds.
+- **[Token-Shrinker](https://github.com/suriya911/Token-Shrinker)** — Rust context-compression engine that reduced a 16,000-token repository context to under 8,000 tokens on the benchmark suite while preserving citations and evidence. Also available as a TypeScript SDK, MCP tool, and VS Code extension.
+- **[ClaimPilot Pro](https://github.com/suriya911/ClaimPilot-Pro)** — Gemini-based ICD-10 and CPT suggestions in under six seconds, with a fine-tuned BERT classifier that flags claims for review. FastAPI runs on AWS Lambda with S3 document intake.
 
-At Cobot, I configure, test, and troubleshoot robotic arms. I completed an M.S. in Computer Science at San José State University and am pursuing an M.S. in Financial Engineering at WorldQuant University.
+## Education
+
+- **M.S. in Computer Science**, San Jose State University · August 2024–May 2026
+- **B.Tech in Information Technology**, Anna University · August 2020–April 2024
+
+## Technical focus
+
+Python · FastAPI · PyTorch · LLMs and agentic AI · RAG · LangChain · LangGraph · FAISS · Pinecone · Spring Boot · PostgreSQL · AWS · Docker · Kubernetes · Robotics
 
 ## Beyond engineering
 
-I recharge with nature trips, photography, chess, and fitness. I value direct communication, responsible ownership, and making space for life beyond work.
+Nature trips · Photography · Chess · Fitness
