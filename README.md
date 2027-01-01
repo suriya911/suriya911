@@ -20,8 +20,8 @@ I build production AI systems, backend services, and robotics software. My work 
 
 ## Education
 
-- **M.S. in Computer Science**, San Jose State University · August 2024–May 2026
-- **B.Tech in Information Technology**, Anna University · August 2020–April 2024
+- **M.S. in Engineering (Computer Science & AI/ML Focus)**, San Jose State University · 2024–2026
+- **B.Tech in Information Technology (Computer Science & AI Coursework)**, Anna University · 2020–2024
 
 ## Technical focus
 
